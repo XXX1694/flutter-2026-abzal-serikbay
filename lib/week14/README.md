@@ -30,6 +30,6 @@ Only what was actually done on this machine is ticked.
 - [x] INTERNET in the main manifest
 - [x] arm64 APK with `--obfuscate --split-debug-info`, copied to `releases/1.0.1+2/`
 - [x] About screen shows version, mode, env, host
-- [x] installed on a real phone (Pixel 8 Pro) from the file with `adb install`; the phone has no SIM, so the mobile-data part was not done; the offline view appeared as expected
+- [x] installed on a real phone (Pixel 8 Pro) from the file with `adb install`; the phone has no SIM, so it ran over Wi-Fi, not mobile data; signed in after a restart, 10 users loaded (`screenshot_users_online.png`), Wi-Fi off and reopen: saved list with the banner (`screenshot_offline_banner.png`)
 - [x] GitHub Release v1.0.1 with the APK
 - [x] `screenshot_about_release.png`, `screenshot_release_page.png`

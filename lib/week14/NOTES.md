@@ -8,4 +8,4 @@
 - `permission_handler` is pinned to `^12.0.1`: version 13 pulls `permission_handler_android` 14, whose Gradle script does not compile with this project's Android Gradle Plugin.
 - On the phone About shows `1.0.1 (2002)`, not `(2)`: with `--split-per-abi` Flutter adds 2000 to the versionCode for arm64, so the store sees 2002. The spec's `(2)` would come from a build without splits.
 - The release build shows no Developer host tile in Settings: the `kDebugMode` gate works.
-- Not done: install over mobile data (the phone has no SIM).
+- Not done: install over mobile data (the phone has no SIM); the phone was on Wi-Fi.
